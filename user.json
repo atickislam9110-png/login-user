@@ -15,9 +15,10 @@
     },
     {
         "device_id": "ba6719813b2dc879",
-        "username": "user12",
-        "password": "pass12",
-        "expirydate": "31-12-2027",
+        "username": "joyonto",
+        "password": "12345",
+        "expirydate": "29-12-2026",
         "Allowoffline": false
     }
-    ]
+   
+]
